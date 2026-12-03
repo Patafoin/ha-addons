@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.13.0
+
+- Reconciled transactions stay editable: amount, date and splits can be changed without un-reconciling first (the reconciled balance follows; a transfer's other leg follows even when reconciled). Deleting a reconciled transaction is still refused.
+
 ## 0.12.0
 
 - Profiles: separate sets of accounts, categories, classes and payees (no access control, just separate views). Existing data goes to the first profile, `Default`. Requires the My Bank integration 0.23.1 or later to manage them (Settings → Devices & services → My Bank → Configure).
